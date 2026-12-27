@@ -19,7 +19,8 @@
 
 ## 실행하려면
 - Java 8, Maven, 톰캣 같은 서블릿 컨테이너, MySQL이 필요합니다.
-- `webapp/WEB-INF/config/jdbc.properties`의 접속 정보를 자신의 환경에 맞게 바꿉니다.
+- `webapp/WEB-INF/config/jdbc.properties`의 접속 주소와 사용자를 자신의 환경에 맞게 바꿉니다.
+- DB 비밀번호는 파일에 적지 않고 환경 변수 `DB_PASSWORD`로 넣습니다. 톰캣(또는 이클립스)을 켜기 전에 설정해야 하고, 없으면 앱이 시작되지 않습니다.
 - 테이블을 만드는 SQL은 저장소에 없습니다. `UserDAO.java`의 쿼리를 참고합니다.
 
 ## 라이선스
